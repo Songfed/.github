@@ -21,4 +21,4 @@
 - [Contribute code](https://github.com/Songfed/songfed/blob/main/CONTRIBUTING.md) or [add a language](https://github.com/Songfed/songfed/blob/main/docs/TRANSLATING.md)
 - See [what is planned](https://github.com/Songfed/songfed/blob/main/ROADMAP.md)
 
-Songfed is in development and has no release yet. Most of the code was written with AI (Claude), directed and tested by Tigran. License: AGPL-3.0-or-later.
+[Version 0.1](https://github.com/Songfed/songfed/releases/tag/v0.1.0) is an early release: it works and is tested, but expect changes. Most of the code was written with AI (Claude), directed and tested by Tigran. License: AGPL-3.0-or-later.
