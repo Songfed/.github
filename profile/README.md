@@ -15,6 +15,7 @@
 
 ## Take part
 
+- [Open the live demo](https://music.songfed.org/) and listen without an account (sign-ups are closed there)
 - [Try it on your computer](https://github.com/Songfed/songfed#try-it-on-your-computer), or [run your own server](https://github.com/Songfed/songfed/blob/main/docs/SELF_HOSTING.md)
 - [Report a problem or suggest something](https://github.com/Songfed/songfed/issues/new/choose)
 - [Contribute code](https://github.com/Songfed/songfed/blob/main/CONTRIBUTING.md) or [add a language](https://github.com/Songfed/songfed/blob/main/docs/TRANSLATING.md)
