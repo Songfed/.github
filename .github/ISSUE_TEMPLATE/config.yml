@@ -1,10 +1,10 @@
 blank_issues_enabled: true
 contact_links:
   - name: Question
-    url: https://github.com/Songfed/songfed/discussions/new?category=q-a
+    url: https://github.com/orgs/Songfed/discussions/new?category=q-a
     about: Ask how something works or how to set up a server.
   - name: Idea
-    url: https://github.com/Songfed/songfed/discussions/new?category=ideas
+    url: https://github.com/orgs/Songfed/discussions/new?category=ideas
     about: Suggest a feature or an improvement, and talk it over with others.
   - name: Security problem
     url: https://github.com/Songfed/songfed/security/advisories/new
